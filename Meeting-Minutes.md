@@ -7,7 +7,7 @@
 ### Key Discussion Points
 - **Boilerplate Code**: 
   - Agreed on the necessity of a boilerplate code to facilitate app development.
-  - **Action**: David to start work on the boilerplate as most members are occupied with midterms.
+  - **Action**: Shaheer start boilerplate
 
 - **UML Diagram**:
   - Shaheer and Abs to take responsibility for finalizing the UML diagram.
