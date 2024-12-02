@@ -50,3 +50,39 @@
 
 - **Branch Merging and Component Integration**:
   - **Action**: Verify that all branches are merged and each component of the app is correctly connected.
+
+---
+
+## November 12 Meeting
+
+- **Return from Reading Week**
+  - **Part 3 Feedback Review**: Discussed what went went well and what we need to improve by the deadline
+  - New tasks have been assigned to everyone to complete by the final deadline
+
+- **Testing**:
+  - **Urgent**: We did not finish tests in time it is still a factor that needs to be addressed.
+
+---
+
+
+## November 19 Meeting
+
+**Key Updates**
+  - Development is going smoothly
+  - Tests are being created
+
+**Important**
+  - When someone has nothing to do, either work on tests or go through the issues tab
+
+---
+
+## November 30 Meeting
+
+**Final Cleanup**
+  - Everyone is working on the final implementation of the app
+  - Discussed a time to set aside to prepare the presentation for our app 
+
+---
+
+
+
