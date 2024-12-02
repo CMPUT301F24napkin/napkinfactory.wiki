@@ -55,32 +55,31 @@
 
 ## November 12 Meeting
 
-- **Return from Reading Week**
-  - **Part 3 Feedback Review**: Discussed what went went well and what we need to improve by the deadline
-  - New tasks have been assigned to everyone to complete by the final deadline
+- **Return from Reading Week**  
+  - **Part 3 Feedback Review**: Reviewed the feedback received for Part 3 of the project. Discussed strengths and areas needing improvement to meet the final deadline.  
+  - Assigned new tasks to team members, focusing on addressing the feedback and ensuring progress aligns with project milestones.
 
-- **Testing**:
-  - **Urgent**: We did not finish tests in time it is still a factor that needs to be addressed.
+- **Testing**:  
+  - **Urgent**: Noted that testing remains incomplete and must be prioritized. Emphasized the need for immediate attention to avoid impacting the final deliverable.
 
 ---
 
-
 ## November 19 Meeting
 
-**Key Updates**
-  - Development is going smoothly
-  - Tests are being created
+**Key Updates**  
+  - Development is proceeding as planned, with progress on key features nearing completion.  
+  - Work on test cases is ongoing to ensure functionality and reliability.
 
-**Important**
-  - When someone has nothing to do, either work on tests or go through the issues tab
+**Important**  
+  - Those without assigned tasks: contribute to test creation or review open issues in the project’s issues tab. This ensures that everyone stays productive and contributes to project goals.
 
 ---
 
 ## November 30 Meeting
 
-**Final Cleanup**
-  - Everyone is working on the final implementation of the app
-  - Discussed a time to set aside to prepare the presentation for our app 
+**Final Cleanup**  
+  - The team is focused on the final implementation phase, addressing last-minute bugs and refining app functionality.  
+  - Agreed to schedule a dedicated session to prepare and rehearse the presentation for the app. .
 
 ---
 
